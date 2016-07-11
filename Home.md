@@ -1,11 +1,11 @@
 Welcome to the hello-world wiki!##Installatiion steps for linux based machines
 
 ###1. Install virtual environment
-   $ pip install virtualenv
+     $ pip install virtualenv
 
 ###2. Create a new virtual environment and activate it
-   $ virtualenv testEnv
-   $ source testEnv/bin/activate
+     $ virtualenv testEnv
+     $ source testEnv/bin/activate
 
 ###3.Now create a database
     $ python manage.py migrate
@@ -16,6 +16,6 @@ Welcome to the hello-world wiki!##Installatiion steps for linux based machines
 "
 	
 ###5. Run the server
-   $ python manage.py runserver 
+     $ python manage.py runserver 
 
 ###6. Access webpage at "http://localhost:8000/"
